@@ -1,0 +1,11 @@
+id,type,coordinates_x,coordinates_y,description
+entrada_principal,exit,"0,1,2,3","0,0,0,0",Entrada principal del evento
+salida_norte,exit,"12,13,14","0,0,0",Salida norte
+salida_sur,exit,"12,13,14","14,14,14",Salida sur
+salida_este,exit,"24,24,24","7,8,9",Salida lateral este
+baños_norte,bathroom,"3,4,5,3,4,5","1,1,1,2,2,2",Complejo baños norte
+baños_sur,bathroom,"3,4,5,3,4,5","12,12,12,13,13,13",Complejo baños sur
+baños_centro,bathroom,"20,21,20,21","7,7,8,8",Baños área central
+obstáculo_columna_1,obstacle,"10,11","6,6",Columnas estructurales zona 1
+obstáculo_columna_2,obstacle,"15,16","6,6",Columnas estructurales zona 2
+obstáculo_columna_3,obstacle,"10,11","9,9",Columnas estructurales zona 3

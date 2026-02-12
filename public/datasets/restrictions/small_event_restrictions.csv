@@ -1,0 +1,5 @@
+id,type,coordinates_x,coordinates_y,description
+entrada_principal,exit,"0,1,2","0,0,0",Entrada principal del evento
+salida_lateral,exit,"14,14,14","3,4,5",Salida lateral derecha
+baños_principales,bathroom,"6,7,6,7","0,0,1,1",Baños principales
+obstáculo_columna,obstacle,"7,8","4,4",Columnas estructurales

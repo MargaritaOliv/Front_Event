@@ -1,0 +1,20 @@
+id,type,coordinates_x,coordinates_y,description
+entrada_principal,exit,"0,1,2,3,4","0,0,0,0,0",Entrada principal del evento
+entrada_secundaria,exit,"15,16,17","0,0,0",Entrada secundaria norte
+salida_norte_1,exit,"25,26,27","0,0,0",Salida norte zona 1
+salida_sur_1,exit,"15,16,17","24,24,24",Salida sur zona 1
+salida_sur_2,exit,"25,26,27","24,24,24",Salida sur zona 2
+salida_oeste,exit,"0,0,0","10,11,12",Salida lateral oeste
+salida_este,exit,"34,34,34","10,11,12",Salida lateral este
+baños_norte_principales,bathroom,"5,6,7,8,5,6,7,8","2,2,2,2,3,3,3,3",Complejo sanitario norte
+baños_sur_principales,bathroom,"5,6,7,8,5,6,7,8","21,21,21,21,22,22,22,22",Complejo sanitario sur
+baños_centro_oeste,bathroom,"12,13,14,12,13,14","8,8,8,9,9,9",Baños zona central oeste
+baños_centro_este,bathroom,"20,21,22,20,21,22","8,8,8,9,9,9",Baños zona central este
+baños_vip,bathroom,"30,31,30,31","12,12,13,13",Baños área VIP
+obstáculo_columna_1,obstacle,"10,11","6,6",Columnas estructurales zona 1
+obstáculo_columna_2,obstacle,"24,25","6,6",Columnas estructurales zona 2
+obstáculo_columna_3,obstacle,"10,11","12,12",Columnas estructurales zona 3
+obstáculo_columna_4,obstacle,"24,25","12,12",Columnas estructurales zona 4
+obstáculo_columna_5,obstacle,"10,11","18,18",Columnas estructurales zona 5
+obstáculo_columna_6,obstacle,"24,25","18,18",Columnas estructurales zona 6
+obstáculo_pilar_central,obstacle,"17,18,17,18","11,11,12,12",Pilar central del venue

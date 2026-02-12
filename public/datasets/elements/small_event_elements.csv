@@ -1,0 +1,9 @@
+id,type,width,height,priority,requires_access
+stand_principal,stand,3,3,8,true
+escenario_pequeño,stage,4,3,9,true
+food_court,food_area,5,3,7,true
+area_descanso_1,rest_area,3,3,6,false
+info_punto_1,info_point,2,2,5,true
+stand_artesanias,stand,3,2,6,true
+area_descanso_2,rest_area,3,3,5,false
+stand_tecnologia,stand,3,2,7,true
